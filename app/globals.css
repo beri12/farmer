@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #F5BB27;
+  --color-secondary: #353535;
+}
+
+
+
+::-webkit-scrollbar{width: 8px !important; height:  8px !important;}
+::-webkit-scrollbar-thumb{background:  #F5BB27;}
+::-webkit-scrollbar-track{background:  #fff;}
+
+
+
+
+
+
+.container{width: 96%; margin: auto;}
+
+.swiper-button-next,.swiper-button-prev{display:  flex; align-items:  center; justify-content: center; width: 50px !important;
+ height: 50px  !important; background: #fff !important; border-radius: 100%  !important;}
+ .swiper-button-next svg,.swiper-button-prev svg{color: #000 !important; width: 15px !important;}
+ .swiper-button-next:hover,.swiper-button-prev:hover{@apply !bg-primary}
+ .swiper-button-next:hover svg,.swiper-button-prev:hover svg{color: #fff !important;}
+
+ .MuiTabs-list button{font-weight: 600 !important;}
+ .MuiTabs-list .Mui-selected{@apply !text-primary}
+ .MuiTabs-indicator{ background-color: #F5BB27 !important;}
+
+ .MuiTabScrollButton-root svg{font-size: 20px !important; width: 20px !important; height: 20px !important;}
+
+
+ .btn-border-g{border: 1px solid #F5BB27 !important; font-weight:  600 !important; color: #F5BB27 !important};
+
+ .btn-border-g:hover{background: #F5BB27 !important;  color: #fff !important; }
+
+ .btn-g{border: 1px solid #F5BB27 !important; font-weight: 600 !important; color: #fff !important; background: #F5BB27 !important; padding: 8px 15px !important;}
+ .btn-g:hover{color: #fff  !important; background:  #353535 !important;}
+
+ hr{border-color: rgba(0, 0, 0, 0.1) !important;}
+
+ .scroll::-webkit-scrollbar-thumb{background:  #ccc !important}
+
+ .MuiFormGroup-root .MuiTypography-root{font-size:  14px  !important;}
+
+ .MuiFormGroup-root .Mui-checked .MuiSvgIcon-root{fill: #F5BB27 !important}
+ .Mui-checked .MuiSvgIcon-root{fill: #F5BB27 !important}
+ .MuiFormGroup-root .MuiFormControlLabel-root .MuiCheckbox-root{padding: 5px  !important; padding-left: 10px !important ;} 
+
+ .ratingFilter .MuiCheckbox-root{padding-left: 0px !important;}
+
+ .ReactCollapse--collapse {
+  transition: height 300ms;
+}
+
+.range-slider{height: 5px !important;}
+.range-slider .range-slider__thumb,.range-slider__range{@apply !bg-primary}
+
+.range-slider .range-slider__thumb{width: 18px !important; height: 18px !important}
+
+.MuiList-root li{font-size: 15px !important;}
+
+
+
+.MuiPaginationItem-circular.Mui-selected{background-color: #F5BB27 !important; color: #fff !important; }
+
+
+qtyDrop .MuiList-root{max-height: 250px !important; overflow-y: scroll !important;}
+#qtyDrop .MuiList-root::-webkit-scrollbarthumb{background: #ccc !important;}
